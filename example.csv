@@ -1,0 +1,5 @@
+element_id,level,conduit_type,diameter_mm,length_m
+DEMO-01,L1,EMT,25,4.75
+DEMO-02,L1,EMT,25,3.25
+DEMO-03,L1,EMT,32,2.40
+DEMO-04,L2,EMT,25,5.60
